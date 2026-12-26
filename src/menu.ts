@@ -27,6 +27,7 @@ const SOON = 'Coming later';
 const RAILS: [View, string][] = [['tram', 'Tram'], ['metro', 'Metro'], ['both', 'Both']];
 /** Lines that do not run in real life. Their badge is an outline, as line 15 took over the colour of 11. */
 const CLOSED_NOTE = 'Closed in real life, open here';
+/** Keeps the game's old name: a new one would lose what players have saved. */
 const STORE = 'oslo-tram-sim.choice';
 
 /** What is picked now. The vehicle is the tram, unless `what` is the car. `last` is what the tram was to do, for coming back to it from the car. */
@@ -307,7 +308,7 @@ export class Menu {
     const cards = VEHICLES.map(({ id, name, skins }) => card('vehicle', id, skins[0].id, name)), skins = VEHICLES.flatMap((v) => v.skins.map((s) => card('skin', s.id, s.id, s.name, v.id)));
     const tools = '<div class="tools"><button type="button" class="set quiet">Settings</button><button type="button" class="keys quiet">Controls</button></div>';
     return `<form class="garage">
-      <header><h1>Oslo simulator</h1>${tools}</header>
+      <header><h1>Oslo Sporveissimulator</h1>${tools}</header>
       <div class="stage"></div>
       <div class="about"><h2></h2></div>
       <div class="cards" role="radiogroup" aria-label="Vehicle">${cards.join('')}</div>

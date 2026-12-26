@@ -1,4 +1,4 @@
-# Oslo simulator
+# Oslo Sporveissimulator
 
 Drive Oslo's trams through the real city, right in your browser. The track, stops, streets, hills and buildings follow the real Oslo, and the other trams run to the real timetable.
 

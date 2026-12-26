@@ -16,6 +16,7 @@ export interface LookHost {
   tell(text: string): void;
 }
 
+/** Keeps the game's old name: a new one would lose what players have saved. */
 const STORE = 'oslo-tram-sim.look';
 /** Browsers refuse to lock again so soon after Esc. And some never say no, they just do nothing. */
 const COOL = 1400, PATIENCE = 1500; // ms

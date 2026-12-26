@@ -1,4 +1,4 @@
-# Oslo simulator: the full guide
+# Oslo Sporveissimulator: the full guide
 
 Everything in the game, every key, and how it is built. For a short start, see the [README](../README.md).
 

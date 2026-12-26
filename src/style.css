@@ -19,7 +19,7 @@ a { color: inherit; }
 #menu > form { flex: 1 0 auto; display: flex; flex-direction: column; min-width: 0; }
 #menu > form[hidden] { display: none; }
 #menu header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px var(--pad) 8px; }
-#menu h1 { font-size: 22px; } #menu h2 { font-size: 20px; font-weight: 600; line-height: 1.25; }
+#menu h1 { font-size: min(22px, 4.7vw); } #menu h2 { font-size: 20px; font-weight: 600; line-height: 1.25; }
 #menu .quiet { flex: none; background: none; color: var(--dim); font-size: 15px; padding: 8px 10px; }
 #menu .quiet:hover { color: var(--ink); background: var(--field); }
 #menu .tools { display: flex; margin-right: -10px; }
